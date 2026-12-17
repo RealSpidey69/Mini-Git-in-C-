@@ -1,0 +1,3 @@
+build/
+.minigit/
+__pycache__/
